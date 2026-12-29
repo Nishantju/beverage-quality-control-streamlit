@@ -1,0 +1,43 @@
+# Virtual Environment
+.venv311/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# macOS (optional)
+.DS_Store
+# Streamlit local database
+/data/*.db
+/data/*.sqlite
+/data/*.sqlite3
+
+# Local secrets
+.streamlit/secrets.toml
+
+# Python environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Local databases
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Temporary files
+__pycache__/
+*.py[cod]
+desktop.ini
